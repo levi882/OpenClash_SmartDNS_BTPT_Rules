@@ -1,7 +1,10 @@
 # Generated from Custom_Proxy_Domain.yaml
 # Source: api.asailor.org
-# Total: 17
+# Total: 20
 
+-.tailscale.com
+-.ts.net
+-.www.tailscale.com
 7pzzv.us
 arduino.cc
 clientservices.googleapis.com
