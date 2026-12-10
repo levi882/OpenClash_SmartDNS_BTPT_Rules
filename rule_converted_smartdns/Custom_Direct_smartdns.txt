@@ -1,6 +1,6 @@
 # Generated from Custom_Direct_Domain.yaml
 # Source: api.asailor.org
-# Total: 1462
+# Total: 1499
 
 -.controlplane.tailscale.com
 -.derp10b.tailscale.com
@@ -139,6 +139,7 @@
 373979.cc
 37rk0rihje.com
 3ced.top
+3cfood.com
 3d-apollo.com
 3dwhere.com
 3gxk.net
@@ -184,6 +185,7 @@
 7sef.com
 800686.xyz
 80168930.com
+80597668.com
 847ds.com
 85sc.com
 86656.net
@@ -199,14 +201,17 @@
 900cha.com
 91biu.work
 91shenfan.com
+92431820.com
 975135.xyz
 97973399.com
 985hezi.com
 998tool.com
 9999jt.com
+9kr8mza.top
 a047.com
 a0d.top
 aaawz.cc
+abctimecdn.com
 abctougu.com
 acepanel.net
 acgdraw.com
@@ -220,6 +225,7 @@ admpv.net
 adobe.com
 adosmo.com
 adsmart.cc
+adyunyi.com
 afeica.com
 afuns.me
 agag.pp.ua
@@ -330,6 +336,7 @@ ca-sinfusi.com
 calmate.cc
 canghaiip.com
 cangjie-lang.net
+cbge.top
 cbn.id
 cc-gateway.com
 cc.ink
@@ -380,6 +387,7 @@ cloudllll.com
 cloudseekr.com
 cmbc.run
 cmhk.com
+cmrh.com
 cn-music.mefun.vip
 cnb.space
 cocav.com
@@ -397,6 +405,7 @@ cqjypg.com
 cqnbmarathon.com
 crrcgo.cc
 crtyhr.com
+csasnet.net
 csqaq.com
 csrqoa.com
 ctzpj.com
@@ -461,6 +470,7 @@ ec766.com
 eceshi.com
 ectaiping.com
 edyr2ip7zg.com
+eetfo.com
 eezygoapi.com
 ehdjskx.com
 einfo-tech.com
@@ -571,10 +581,12 @@ gny.net
 goalmapapp.com
 goka.top
 gongxiangjizhang.com
+gonkamasn.com
 goodq.top
 goofish.pro
 googoc.com
 gootho.com
+gou.fan
 gpetrip.com
 gpgwx.com
 greennet-inc.com
@@ -626,6 +638,7 @@ haofanhuoban.com
 haojieyun.com
 haoxueche.com
 harbourmooc.com
+haruhana.icu
 hbcof.com
 hbctic.com
 hbymfswz.com
@@ -718,6 +731,7 @@ ijdhend.com
 ijingyi.com
 ilucky.net
 imacos.top
+imhu.ink
 indeedpower.com
 inetlab.top
 inextos.com
@@ -772,6 +786,7 @@ jsj.top
 jspvz.com
 jtti.cc
 juantui.com
+jufenba.com
 julebu.co
 jxjktzjt.com
 jxpp.com
@@ -787,6 +802,7 @@ kaipanhong.com
 kaiqi.xin
 kamhing.net
 kancaibao.com
+kanturj.com
 kanv7k.live
 kanxiquan.com
 kaspersky-labs.com
@@ -799,6 +815,7 @@ kejiweixun.com
 kelexuexi.com
 keyoo.com
 kgithub.com
+kingfeer.com
 kiwiot.com
 kke.com.hk
 kkmmy.com
@@ -923,12 +940,14 @@ muhemob.com
 mulingyuer.com
 myfenghua.com
 mykuaidi.com
+mynocode.host
 myrny.xin
 myshopex.com
 mystery0.vip
 mytentv.com
 myviewcloud.com
 mzbcars.com
+n5m2m.cc
 naitanghuyu.com
 naixi.com
 nanhuabx.com
@@ -948,6 +967,7 @@ nmjsjs.com
 nn.ci
 no-mad-sub.one
 nodcloud.com
+noth.me
 noyer.eu.org
 nq6jitu4y.com
 nuanxinhm.com
@@ -995,6 +1015,7 @@ pdhnx.com
 pheicloud.com
 piedaochuan.top
 pinshuxsw.com
+pistag.com
 pixcheese.com
 pjnoeru.top
 pkghund.com
@@ -1036,6 +1057,7 @@ qingjiansoft.com
 qinglue.com
 qiongshu.net
 qiuquan.org
+qjfyx.com
 qjmotorlink.com
 qmeng.top
 qmpx.net
@@ -1105,6 +1127,7 @@ shuangqingtech.com
 shuangxiumall.com
 shuinfo.com
 shulex.com
+shumengsomate.com
 shunjing.xin
 shuqiandiqiu.com
 shytkjgs.com
@@ -1125,6 +1148,7 @@ snltty.com
 socbro.com
 sofan.in
 sollin.top
+soofun.online
 soulteary.com
 spisec.com
 spst1.com
@@ -1145,6 +1169,7 @@ susudesu.com
 suto.top
 suu-fun.com
 suyur.com
+svenson.vip
 svyun.com
 sxdidc.com
 sxjd.ink
@@ -1157,7 +1182,9 @@ sysbbs.com
 szfx.top
 szmtzd.com
 sztopten.com
+szyfyy.com
 szyrtech.com
+tadelove.com
 taichuansmart.com
 tailgdd.com
 taiqp.com
@@ -1189,6 +1216,7 @@ thispx.com
 thmnet.com
 threep.top
 threewinnersid.com
+thw8p8.com
 tianlala.com
 tianruo.xyz
 timbrd.com
@@ -1213,6 +1241,7 @@ tozi-cn.top
 tracker.ink
 trjho.com
 ts3.ink
+ttcl.top
 ttshitu.com
 tualatin.club
 tulipsport.com
@@ -1266,6 +1295,7 @@ wanzd.com
 warmheart.top
 wawo.cc
 we-stats.com
+webchecks.site
 webportal.top
 webs.vc
 weiguangshanyao.com
@@ -1334,6 +1364,7 @@ xinghaiwaimai.com
 xingmojs.com
 xingpaste.com
 xingyaozhilian.com
+xinjngtech.com
 xinstall.top
 xinxinlan.ink
 xinyonghome.com
@@ -1341,6 +1372,7 @@ xiqueer.com
 xiuxitong.com
 xiwang.com
 xixih.cc
+xkdaili.com
 xkkapk.com
 xmearth.online
 xmsnh.com
@@ -1373,6 +1405,7 @@ ycyct.com
 ydayc.com
 ydxian.xyz
 yeguo-duanju.online
+yeguo.app
 yeguodj.com
 ygdj17.com
 yh29798.com
@@ -1382,6 +1415,7 @@ yibanbianji.com
 yicaiykt.com
 yikeapi.com
 yingshi.dog
+yinuofuli.com
 yishares.com
 yiso.fun
 yixc.com
@@ -1396,6 +1430,7 @@ yojoy.mobi
 yojoy.vip
 yongyu.xyz
 yooc.me
+yoouxuan.com
 youkuimg.icu
 youqian.pro
 youzhiyouxing.com
@@ -1410,6 +1445,7 @@ yunqin.online
 yunzuoye.net
 yx007.com
 yydsys.de
+yylit.com
 yyshub.top
 yyxdmn.com
 yzcsoft.com
@@ -1430,6 +1466,7 @@ zhijiwenhua.xyz
 zhituwujie.com
 zhixingyunke.com
 zhongancloud.com
+zhongtmz.com
 zhouyiy.com
 zhu.today
 zhytstudio.com
