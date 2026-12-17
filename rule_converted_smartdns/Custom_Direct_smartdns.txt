@@ -1,6 +1,6 @@
 # Generated from Custom_Direct_Domain.yaml
 # Source: api.asailor.org
-# Total: 1499
+# Total: 1550
 
 -.controlplane.tailscale.com
 -.derp10b.tailscale.com
@@ -119,18 +119,22 @@
 14590562.com
 153532.com
 16688.store
+17227877.com
 17van.com
+18927710.com
 1996999.xyz
 1o057bolbb.com
 1panel.dev
 204cloud.com
 225284.xyz
+23hh.la
 25mao.com
 264788.xyz
 26531313.com
 2mcnxs.cc
 33442805.com
 34619481.com
+360caigoubang.com
 360luxiang.com
 365ting.com
 365wp.top
@@ -148,6 +152,7 @@
 43645202.com
 4399zmxy.com
 44nc.com
+477zw3.com
 4942.cc
 4kgj.com
 4kzn.cc
@@ -177,6 +182,7 @@
 6z2h1lycfw.cc
 71.am
 7189099.com
+73401839.com
 737698.xyz
 757abc.com
 77505113.com
@@ -232,6 +238,7 @@ agag.pp.ua
 agentkey.app
 agentscope.io
 agi2rjr.cc
+ahao.sale
 ahlt10010.com
 aibeike.com
 aibox.eu.org
@@ -243,6 +250,7 @@ ainfinit.com
 aisnogames.com
 aistudio-app.com
 aitongqian.com
+aixiashu.la
 aiyohoo.com
 akamaihd.net
 akamaized.net
@@ -266,6 +274,7 @@ aoc.com
 aocdisplays.com
 aoxox.com
 ap-leasing.com
+apicx.asia
 apm-log-upload-os.hoyoverse.com
 appracle.com
 aqtwwx.net
@@ -372,8 +381,10 @@ china-amass.com
 chinatle.com
 chixiatech.com
 chocolateswap.com
+chuangke.tv
 chuguansmart.com
 chujingapp.com
+chujingservice.com
 chushi.cool
 chyqaq.online
 ciallo.party
@@ -443,6 +454,7 @@ dircleaner.com
 divoiotcloud.com
 diyiedu.com
 dldcsj.com
+dmwxc.cc
 dnshe.com
 doc110.com
 docker.1panel.live
@@ -458,6 +470,7 @@ dskj-ops.com
 dtinsure.com
 dtproj.top
 dushe1.app
+duswx.com
 dw2.co
 dw8.co
 dw9.co
@@ -489,6 +502,7 @@ eye4cloud.com
 eyosc.com
 f691ax6.cc
 faka163.com
+faramita.cloud
 fastify.cc
 fb71ef91e1014.beer
 fdfinvoice.com
@@ -514,6 +528,7 @@ flingtrainer.com
 fm-vip.com
 fnspeed.net
 fofuai.com
+fosunxcz.com
 founderyt.com
 fowep.com
 freetv.top
@@ -646,6 +661,8 @@ hclassplatform.com
 hdbz.net
 hdcm00.com
 heifeichixu.com
+heiliao.com
+hellotalk.com
 hexieark.com
 hexiny.com
 heysida.com
@@ -676,6 +693,7 @@ houwei-tech.com
 hoyoget.com
 hpr7e.top
 hprtupgrade.com
+hqbsh.com
 hrhgstock.com
 hsbc.com.hk
 hsdxdl.com
@@ -689,6 +707,7 @@ huacheng2025.com
 huajian.ink
 huangguoai.ai
 huangyusz.space
+huaya.cc
 hub.crdz.gq
 hub.gitmirror.com
 hub.rat.dev
@@ -702,6 +721,7 @@ hwbim.com
 hwjianmo.com
 hwwlyz.com
 hwzuku.com
+hx0.store
 hxzhyl.com
 hybiome.com
 hzhuanen.top
@@ -729,6 +749,7 @@ iflytck.com
 igpsport.com
 ijdhend.com
 ijingyi.com
+ikuns.top
 ilucky.net
 imacos.top
 imhu.ink
@@ -757,6 +778,7 @@ istoreos.com
 itptg.com
 itui.cc
 iya365.com
+jahwaec.com
 jbsy20riz9.com
 jduoduo.com
 jfjt.cc
@@ -770,16 +792,19 @@ jiaohukejian.com
 jiaoyanyun.com
 jieyoutsg.com
 jieyunwangluokeji.com
+jijia-co.com
 jiliuwang.net
 jinbizhihui.com
 jingheiot.com
 jingxi-wl.com
 jinsan168.com
+jinshida2025.com
 jinzanzan.com
 jiqw.com
 jjwer.com
 jjzyy.org
 jkgeek.com
+jmlldsc.com
 jnsjz.com
 jqcha.com
 jsj.top
@@ -824,6 +849,7 @@ kmeila.com
 koebpmhcce.com
 kuaicha888.com
 kudashi.com
+kukecun.com
 kukongjian.com
 kuktxu.com
 kuleu.com
@@ -838,6 +864,7 @@ ldd678.com
 leadweigh.com
 leelen.com
 letaoedu.com
+letnovel3.com
 leux.net
 lezuan6.com
 lfdapengu.com
@@ -847,6 +874,7 @@ lianguo-tech.com
 liangyuji.com
 libtv.com
 lightmake.site
+limaogushi.com
 linka2a.net
 linkcircle.net
 linkease.net
@@ -864,6 +892,7 @@ longmenshuju.com
 loveutips.com
 lsbj365.com
 lsposed.zip
+ltxs.la
 lty02.com
 lucky.gd
 lujiangct.top
@@ -980,6 +1009,7 @@ oath.com
 oceando.cloud
 oemdss.com
 ohdnhxj.com
+oiapi.net
 ok321.top
 omq.cc
 onebuygz.com
@@ -1014,6 +1044,7 @@ pdf001.com
 pdhnx.com
 pheicloud.com
 piedaochuan.top
+pinshuke1.com
 pinshuxsw.com
 pistag.com
 pixcheese.com
@@ -1044,6 +1075,7 @@ pupumall.cc
 pvz1.com
 pwithe.com
 pziqna.net
+qbmfxs.com
 qdgsny.com
 qianfan.app
 qiankunshopping.com
@@ -1062,6 +1094,7 @@ qjmotorlink.com
 qmeng.top
 qmpx.net
 qpe27.top
+qqzeng.com
 qswpt.com
 quanxinfu.com
 quanzhua.com
@@ -1118,14 +1151,19 @@ shanghongbei.com
 share123.top
 shccywlkj.xyz
 shemen365.com
+shenshuzw.info
+shenshuzw.net
 shenzhendongwei.com
 shineacc.com
 shirui3.com
 shrxnet.com
 shsw.top
+shu009.com
 shuangqingtech.com
 shuangxiumall.com
+shubang.net
 shuinfo.com
+shukuge.info
 shulex.com
 shumengsomate.com
 shunjing.xin
@@ -1135,6 +1173,7 @@ shyxhy.com
 sisiim.com
 sixloy428.top
 sjchess.com
+sjshuku.com
 sjyywy.com
 skktec.com
 sksight.com
@@ -1149,6 +1188,7 @@ socbro.com
 sofan.in
 sollin.top
 soofun.online
+sososhu.com
 soulteary.com
 spisec.com
 spst1.com
@@ -1199,6 +1239,7 @@ tcp.mk
 tcp.pub
 tcp5.com
 tcy365.net
+tdp.fan
 tdrgame.top
 teoyouth.com
 terra-master.com
@@ -1244,6 +1285,7 @@ ts3.ink
 ttcl.top
 ttshitu.com
 tualatin.club
+tuihaowu.com
 tulipsport.com
 tumukaoyan.com
 tuxing.art
@@ -1291,6 +1333,7 @@ vtools.online
 vv1865.com
 vvhan.com
 wallecube.com
+wanxinggames.com
 wanzd.com
 warmheart.top
 wawo.cc
@@ -1300,6 +1343,7 @@ webportal.top
 webs.vc
 weiguangshanyao.com
 weixinpcs.com
+wenxue88.com
 wenyi188.com
 wera.eu.org
 weshape3d.com
@@ -1329,11 +1373,14 @@ wwwwqq.com
 wxdw.top
 wyswgb.com
 x-gpu.com
+x23wxw6.com
 x86pi.com
 xaippc.com
 xbcloudprint.com
 xbgjw.com
+xbiquwk.com
 xboxfan.com
+xddxs.info
 xdqtech.com
 xdtool.com
 xesabc.com
@@ -1385,6 +1432,7 @@ xn--nsr30b.cc
 xn--vhqr42drhf5k7b.com
 xn--zfru1ggxt.fun
 xopenbeta.com
+xuanhuange.info
 xuanyuancode.com
 xuepaipai.com
 xuyuanyi.com
@@ -1401,6 +1449,7 @@ yc027.com
 ychpt.com
 ycjintou.com
 ycoo.net
+ycpw1chbvb.com
 ycyct.com
 ydayc.com
 ydxian.xyz
@@ -1413,7 +1462,9 @@ yhxjkj.top
 yi-ll.com
 yibanbianji.com
 yicaiykt.com
+yifanera.com
 yikeapi.com
+yilihui.com
 yingshi.dog
 yinuofuli.com
 yishares.com
